@@ -9,20 +9,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* VOICE work, pitch pessoal no espírito do modelo enviado (marinho + dourado, serifa)
+/* VOICE work, pitch pessoal no espírito do modelo enviado (verde-petróleo + areia, serifa)
    IDEA uma tela infinita estilo Prezi: a carreira como mapa, com zoom de uma etapa para a próxima
    PICTURE o próprio mapa: anéis concêntricos, caminho tracejado e quadros espalhados; a trajetória tem 8 capítulos aninhados
-   COLOUR fundo marinho #0d1828, painéis #15243a, tinta creme #f2ede3, dourado #c9a46a, branco da foto
+   COLOUR fundo marinho #0d1828, painéis #14403c, tinta creme #f2ede3, dourado #d4b98c, branco da foto
    TYPE Lora (títulos) + Inter (texto)
    LAYOUT tela cheia com câmera; abaixo de 760px vira rolagem vertical com os quadros empilhados */
-:root{--bg:#0b1524;--navy:#0e1a2b;--panel:#15243a;--panel2:#1b2d47;--ink:#f2ede3;--muted:#a7b1c0;--gold:#c9a46a;--gold2:#e2c48f;--line:rgba(242,237,227,.14);--photo:#f3f3f1;color-scheme:dark}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0b1524}}
-:root[data-theme="dark"]{--bg:#0b1524}
-:root[data-theme="light"]{--bg:#0b1524}
+:root{--bg:#0a2321;--navy:#0e2c2a;--panel:#14403c;--panel2:#1d524c;--ink:#f2ede3;--muted:#a9bcb8;--gold:#d4b98c;--gold2:#e8d5b0;--line:rgba(242,237,227,.14);--photo:#f3f3f1;color-scheme:dark}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0a2321}}
+:root[data-theme="dark"]{--bg:#0a2321}
+:root[data-theme="light"]{--bg:#0a2321}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
-#stage{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#13233a 0%,var(--bg) 70%);touch-action:pan-y}
+#stage{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#13403c 0%,var(--bg) 70%);touch-action:pan-y}
 #world{position:absolute;left:0;top:0;transform-origin:0 0}
 #deco{position:absolute;left:-7000px;top:-5000px;width:15000px;height:10000px;pointer-events:none}
 .f{position:absolute;width:1440px;height:810px;background:var(--navy);border:1px solid var(--line);overflow:hidden;transform-origin:50% 50%;cursor:pointer}
@@ -53,15 +53,15 @@ b{color:#fff;font-weight:600}
 .edu div:first-child{border:0;padding:0}
 .edu strong{display:block;font:500 22px Lora,serif;margin-bottom:4px}
 /* trajetória */
-#traj{background:linear-gradient(180deg,var(--navy),#0c1727)}
+#traj{background:linear-gradient(180deg,var(--navy),#0c2725)}
 #traj .pad{padding:44px 76px}
 #traj h2{font-size:44px}
-.tline{position:absolute;left:84px;right:84px;height:2px;background:linear-gradient(90deg,var(--gold),rgba(201,164,106,.25))}
-.card{position:absolute;width:1440px;height:810px;background:var(--panel);border:1px solid rgba(201,164,106,.45);transform-origin:50% 50%;overflow:hidden;cursor:pointer}
+.tline{position:absolute;left:84px;right:84px;height:2px;background:linear-gradient(90deg,var(--gold),rgba(212,185,140,.25))}
+.card{position:absolute;width:1440px;height:810px;background:var(--panel);border:1px solid rgba(212,185,140,.45);transform-origin:50% 50%;overflow:hidden;cursor:pointer}
 .card .cin{position:absolute;inset:0;padding:64px 84px;display:flex;flex-direction:column;gap:44px}
 .card .k{font:600 46px/1 Inter,sans-serif;color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
 .card h3{font-size:92px;line-height:1.04;margin-top:26px;max-width:1150px}
-.card .big{font:500 230px/1 Lora,serif;color:rgba(201,164,106,.16);position:absolute;right:56px;bottom:-30px}
+.card .big{font:500 230px/1 Lora,serif;color:rgba(212,185,140,.16);position:absolute;right:56px;bottom:-30px}
 .card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:22px;max-width:1080px}
 .card li{font-size:31px;line-height:1.45;color:#dfe3ea;padding-left:34px;position:relative}
 .card li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:12px;background:var(--gold)}
@@ -85,7 +85,7 @@ b{color:#fff;font-weight:600}
 .strip{margin-top:26px;display:flex;gap:30px;align-items:center}
 .strip .num{font-size:52px;flex:none}
 /* IA */
-#ia{background:linear-gradient(135deg,#0e1a2b 0%,#14243b 100%)}
+#ia{background:linear-gradient(135deg,#0e2c2a 0%,#134440 100%)}
 .grid6{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .g{background:rgba(255,255,255,.04);border:1px solid var(--line);padding:24px 26px}
 .g h3{font-size:25px;margin-bottom:8px}
@@ -105,7 +105,7 @@ b{color:#fff;font-weight:600}
 .three div{border-top:1px solid var(--gold);padding-top:16px}
 .three h3{font-size:26px;margin-bottom:6px}
 .three p{font-size:16px;color:var(--muted)}
-.pg{position:absolute;right:40px;bottom:26px;font-size:13px;letter-spacing:.2em;color:#5d6b80}
+.pg{position:absolute;right:40px;bottom:26px;font-size:13px;letter-spacing:.2em;color:#5f7a76}
 /* indicadores */
 .kpis{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .kp{background:var(--panel);padding:24px 26px;border-top:2px solid var(--gold);display:flex;flex-direction:column;gap:8px}
@@ -120,7 +120,7 @@ html.flat .kp .tg{font-size:30px}
 #dep .ey{margin-bottom:16px}
 .quotes{margin-top:26px;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:20px;flex:1}
 .q{background:var(--panel);padding:22px 26px 18px;display:flex;flex-direction:column;gap:10px;position:relative}
-.q::before{content:"\201C";position:absolute;right:22px;top:14px;font:500 90px/1 Lora,serif;color:rgba(201,164,106,.35)}
+.q::before{content:"\201C";position:absolute;right:22px;top:14px;font:500 90px/1 Lora,serif;color:rgba(212,185,140,.35)}
 .q p{font:400 19px/1.45 Lora,Georgia,serif;color:var(--ink);padding-right:50px}
 .q span{margin-top:auto;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border-top:1px solid var(--line);padding-top:12px}
 .q.lead1{grid-row:span 2;padding:28px 28px 22px;border-left:3px solid var(--gold)}
@@ -135,8 +135,19 @@ html.flat .q p{font-size:18px}
 html.flat .q::before{font-size:70px}
 html.flat .q.lead1{grid-row:auto}
 html.flat .q.lead1 p{font-size:19px}
+/* animações v2 */
+#par{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(212,185,140,.22) 1.2px,transparent 1.8px),radial-gradient(rgba(242,237,227,.10) 2px,transparent 2.6px)}
+.f{transition:opacity .9s ease}
+html:not(.flat) .pre .rv{opacity:0;transform:translateY(34px) scale(.97)}
+html:not(.flat) .play .rv{transition:opacity .7s ease,transform .9s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--i)*85ms)}
+html:not(.flat) .f:not(.on):hover{box-shadow:0 0 0 3px rgba(212,185,140,.5)}
+.ring{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.6,0,.2,1) forwards}
+.trail{opacity:0;animation:fadein 1.2s 1.6s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ring,.trail{animation:none;stroke-dashoffset:0;opacity:1}html:not(.flat) .pre .rv{opacity:1;transform:none}}
 /* barra */
-#bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:6px;background:rgba(11,21,36,.86);backdrop-filter:blur(8px);border:1px solid var(--line);padding:6px;z-index:5}
+#bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:6px;background:rgba(10,35,33,.86);backdrop-filter:blur(8px);border:1px solid var(--line);padding:6px;z-index:5}
 #bar button{all:unset;cursor:pointer;color:var(--ink);font:500 14px Inter,sans-serif;height:40px;min-width:40px;padding:0 12px;display:flex;align-items:center;justify-content:center;gap:6px}
 #bar button:hover,#bar button:focus-visible{background:var(--panel2);color:var(--gold2)}
 #bar .lbl{font-size:13px;color:var(--muted);padding:0 10px;min-width:150px;text-align:center;white-space:nowrap}
@@ -181,6 +192,7 @@ html.flat #bar{display:none}
 <div id="prog"></div>
 <div id="hint">Use as setas, a barra abaixo ou clique em um quadro</div>
 <div id="stage">
+<div id="par"></div>
 <div id="world">
 <svg id="deco" viewBox="-7000 -5000 15000 10000" aria-hidden="true"></svg>
 
@@ -226,9 +238,9 @@ html.flat #bar{display:none}
     <h2>Nos momentos de maior pressão do setor, <em>eu estava na linha de frente.</em></h2>
     <div class="hero">
       <div><h3>Desktop → SaaS</h3><p class="sm" style="margin-top:10px">Maior migração de sistemas desktop para nuvem da área pública no país</p><p class="ey" style="font-size:12px;margin:16px 0 0">Coordenação de serviços · 2024–2026</p></div>
-      <div><p class="num">18</p><p class="sm" style="margin-top:10px">anos evoluindo do help desk à coordenação</p></div>
-      <div><p class="num">8</p><p class="sm" style="margin-top:10px">frentes dominadas: suporte, código, dados, integração, implantação, controle externo, gestão e nuvem</p></div>
-      <div><p class="num">15→40</p><p class="sm" style="margin-top:10px">NPS em menos de 1 ano, entre 2025 e 2026</p></div>
+      <div><p class="num"><span data-to="18">18</span></p><p class="sm" style="margin-top:10px">anos evoluindo do help desk à coordenação</p></div>
+      <div><p class="num"><span data-to="8">8</span></p><p class="sm" style="margin-top:10px">frentes dominadas: suporte, código, dados, integração, implantação, controle externo, gestão e nuvem</p></div>
+      <div><p class="num">15→<span data-from="15" data-to="40">40</span></p><p class="sm" style="margin-top:10px">NPS em menos de 1 ano, entre 2025 e 2026</p></div>
     </div>
     <div class="trio">
       <div><h3>eSocial</h3><p class="num">2022</p><p class="sm">Liderança do suporte da maior empresa do segmento na chegada do eSocial à gestão pública.</p></div>
@@ -280,7 +292,7 @@ html.flat #bar{display:none}
       <div class="col"><h3>Transformação digital</h3><ul><li>Automação de processos com IA</li><li>Redesenho de fluxos de atendimento</li><li>Ponte entre times técnicos, negócio e cliente</li><li>Decisão baseada em dados</li></ul></div>
     </div>
     <div class="strip">
-      <p class="num">+6</p>
+      <p class="num">+<span data-to="6">6</span></p>
       <div><p class="sm" style="margin-bottom:10px">áreas onde posso contribuir, sem me prender a um único cargo</p><div class="chips"><span class="chip">Gestão de suporte e serviços</span><span class="chip">Implantação e projetos</span><span class="chip">Customer Success</span><span class="chip">Operações</span><span class="chip">Dados e automação</span><span class="chip">Transformação digital</span></div></div>
     </div>
   </div>
@@ -292,7 +304,7 @@ html.flat #bar{display:none}
     <h2>Decisão com número na mão, <em>não com achismo.</em></h2>
     <div class="kpis">
       <div class="kp"><p class="tg">CSAT</p><h3>Satisfação a cada atendimento</h3><p>Acompanhamento da satisfação do cliente por analista, equipe e tipo de demanda.</p></div>
-      <div class="kp" style="background:var(--panel2)"><p class="tg">NPS 15 → 40</p><h3>Em menos de 1 ano</h3><p>Criei na Blip os fluxos da primeira pesquisa de NPS da empresa e conduzi os planos de ação entre 2025 e 2026.</p></div>
+      <div class="kp" style="background:var(--panel2)"><p class="tg">NPS 15 → <span data-from="15" data-to="40">40</span></p><h3>Em menos de 1 ano</h3><p>Criei na Blip os fluxos da primeira pesquisa de NPS da empresa e conduzi os planos de ação entre 2025 e 2026.</p></div>
       <div class="kp"><p class="tg">SLA</p><h3>Prazos de atendimento</h3><p>Gestão de ANS/SLA de resposta e solução, filas e prioridades.</p></div>
       <div class="kp"><p class="tg">Qualidade</p><h3>Qualidade do atendimento</h3><p>Avaliação dos atendimentos, feedback e desenvolvimento contínuo da equipe.</p></div>
       <div class="kp"><p class="tg">Metas</p><h3>Serviços e faturamento</h3><p>Acompanhamento das metas de serviços e do faturamento gerado pela área.</p></div>
@@ -381,31 +393,43 @@ const deco=document.getElementById('deco');
 const main=['capa','traj','dest','tec','ia','cap','kpi','dep','mov'];
 let d='M'+T.capa.x+' '+T.capa.y;
 for(let i=1;i<main.length;i++){const a=T[main[i-1]],b=T[main[i]];const mx=(a.x+b.x)/2,my=(a.y+b.y)/2,k=.25;d+=` Q${mx-(b.y-a.y)*k} ${my+(b.x-a.x)*k} ${b.x} ${b.y}`;}
-deco.innerHTML=[1500,2700,3900,5100].map((r,i)=>`<circle cx="0" cy="0" r="${r}" fill="none" stroke="#c9a46a" stroke-opacity="${.14-i*.025}" stroke-width="${6-i}"/>`).join('')
- +`<path d="${d}" fill="none" stroke="#c9a46a" stroke-opacity=".45" stroke-width="10" stroke-dasharray="40 34" stroke-linecap="round"/>`
- +main.map(id=>`<circle cx="${T[id].x}" cy="${T[id].y}" r="40" fill="#c9a46a" fill-opacity=".7"/>`).join('')
- +`<text x="-5200" y="4300" font-family="Lora,serif" font-size="2600" fill="#c9a46a" fill-opacity=".05">18</text>`;
+deco.innerHTML=[1500,2700,3900,5100].map((r,i)=>`<circle class="ring" pathLength="1" style="animation-delay:${i*.25}s" cx="0" cy="0" r="${r}" fill="none" stroke="#d4b98c" stroke-opacity="${.14-i*.025}" stroke-width="${6-i}"/>`).join('')
+ +`<path class="trail" d="${d}" fill="none" stroke="#d4b98c" stroke-opacity=".45" stroke-width="10" stroke-dasharray="40 34" stroke-linecap="round"/>`
+ +main.map(id=>`<circle cx="${T[id].x}" cy="${T[id].y}" r="40" fill="#d4b98c" fill-opacity=".7"/>`).join('')
+ +`<text x="-5200" y="4300" font-family="Lora,serif" font-size="2600" fill="#d4b98c" fill-opacity=".05">18</text>`;
 // câmera
-let cam={x:0,y:0,s:1,r:0},cur=0,anim=0;
+let cam={x:0,y:0,s:1,r:0,tx:0,ty:0},cur=0,anim=0;const par=document.getElementById('par');
 const flatMQ=matchMedia('(max-width: 760px)');
 function target(id){const o=T[id],vw=innerWidth,vh=innerHeight-(id==='over'?0:70);
   const k=Math.min(vw/(W*o.s),vh/(H*o.s))*(id==='over'?1:.94);return{x:o.x,y:o.y+(id==='over'?0:35/k),s:k,r:o.r}}
-function apply(c){world.style.transform=`translate(${innerWidth/2}px,${innerHeight/2}px) scale(${c.s}) rotate(${-c.r}deg) translate(${-c.x}px,${-c.y}px)`}
+function apply(c){const tilt=(c.tx||c.ty)?`perspective(1300px) rotateX(${c.tx}deg) rotateY(${c.ty}deg) `:'';
+  world.style.transform=`translate(${innerWidth/2}px,${innerHeight/2}px) ${tilt}scale(${c.s}) rotate(${-c.r}deg) translate(${-c.x}px,${-c.y}px)`;
+  const k=Math.pow(c.s,.35);par.style.backgroundSize=`${60*k}px ${60*k}px,${150*k}px ${150*k}px`;
+  par.style.backgroundPosition=`${-c.x*c.s*.06}px ${-c.y*c.s*.06}px,${-c.x*c.s*.13}px ${-c.y*c.s*.13}px`}
 const ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2;
-function fly(to,ms){cancelAnimationFrame(anim);const from={...cam};
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!ms){cam=to;apply(cam);return}
+function fly(to,ms,cb){cancelAnimationFrame(anim);const from={...cam};to={...to,tx:0,ty:0};
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!ms){cam=to;apply(cam);cb&&cb();return}
   const dist=Math.hypot(to.x-from.x,to.y-from.y)*Math.min(from.s,to.s)/innerWidth;
-  const dip=Math.min(1.6,dist*.5),t0=performance.now();world.style.willChange='transform';
+  const dip=Math.min(2.4,dist*.7),t0=performance.now();
+  const a=rad(from.r),vx=(to.x-from.x)*Math.cos(a)+(to.y-from.y)*Math.sin(a),vy=-(to.x-from.x)*Math.sin(a)+(to.y-from.y)*Math.cos(a),vl=Math.hypot(vx,vy)||1;
+  const amp=Math.min(1,dist*1.5),TX=-vy/vl*26*amp,TY=vx/vl*34*amp;let fired=false;world.style.willChange='transform';
   const fr=now=>{let t=Math.min(1,(now-t0)/ms),e=ease(t);
     const ls=Math.log(from.s)+(Math.log(to.s)-Math.log(from.s))*e;
-    cam={x:from.x+(to.x-from.x)*e,y:from.y+(to.y-from.y)*e,s:Math.exp(ls)/(1+dip*Math.sin(Math.PI*t)),r:from.r+(to.r-from.r)*e};
-    apply(cam);if(t<1)anim=requestAnimationFrame(fr);else{world.style.willChange='auto'}};
+    cam={x:from.x+(to.x-from.x)*e,y:from.y+(to.y-from.y)*e,s:Math.exp(ls)/(1+dip*Math.sin(Math.PI*t)),r:from.r+(to.r-from.r)*e,tx:TX*Math.sin(Math.PI*t)**1.5,ty:TY*Math.sin(Math.PI*t)**1.5};
+    apply(cam);if(t>.86&&!fired){fired=true;cb&&cb()}if(t<1)anim=requestAnimationFrame(fr);else{cam.tx=cam.ty=0;apply(cam);world.style.willChange='auto'}};
   anim=requestAnimationFrame(fr)}
 const lbl=document.getElementById('lbl'),prog=document.getElementById('prog');
-function go(i,ms=1300){cur=Math.max(0,Math.min(steps.length-1,i));const id=steps[cur];
+const RV='.ey,h1,h2,.lead,.tags,.call,.edu,.hero>div,.trio>div,.cols>.col,.grid6>.g,.kpis>.kp,.quotes>.q,.three>div,.b,.strip,.foot,.cin>div,.cin li,.right,.tline,.card';
+function items(el){return [...el.querySelectorAll(RV)].filter(it=>(it.matches('.card')?it.parentElement:it).closest('.card,.f')===el)}
+function count(el){el.querySelectorAll('[data-to]').forEach(n=>{if(n.closest('.card,.f')!==el&&!el.contains(n))return;const a=+(n.dataset.from||0),b=+n.dataset.to,t0=performance.now()+350;
+  const st=now=>{const t=Math.max(0,Math.min(1,(now-t0)/1300)),e=1-(1-t)**3;n.textContent=Math.round(a+(b-a)*e);if(t<1)requestAnimationFrame(st)};n.textContent=a;requestAnimationFrame(st)})}
+function go(i,ms=1500){cur=Math.max(0,Math.min(steps.length-1,i));const id=steps[cur];
+  document.querySelectorAll('.pre,.play').forEach(e=>e.classList.remove('pre','play'));
+  const tel=T[id].el;if(tel&&!flatMQ.matches){items(tel).forEach((it,k)=>{it.classList.add('rv');it.style.setProperty('--i',k)});tel.classList.add('pre')}
+  const arrive=()=>{if(!tel)return;void tel.offsetWidth;tel.classList.remove('pre');tel.classList.add('play');count(tel)};
   document.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));if(T[id].el)T[id].el.classList.add('on');
   lbl.innerHTML=`<strong>${T[id].t}</strong> · ${cur+1}/${steps.length}`;prog.style.width=(cur/(steps.length-1)*100)+'%';
-  if(!flatMQ.matches)fly(target(id),ms);if(cur>0)document.getElementById('hint').style.opacity=0}
+  if(!flatMQ.matches)fly(target(id),ms,arrive);if(cur>0)document.getElementById('hint').style.opacity=0}
 const next=()=>go(cur+1),prev=()=>go(cur-1);
 document.getElementById('bNext').onclick=next;document.getElementById('bPrev').onclick=prev;
 document.getElementById('bOver').onclick=()=>{if(steps[cur]==='over'){go(1)}else{cur=steps.length-1;go(0)}};
@@ -424,8 +448,10 @@ let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{pa
 stage.addEventListener('touchend',e=>{if(sx===null||flatMQ.matches)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)dx<0?next():prev();sx=null});
 function layout(){document.documentElement.classList.toggle('flat',flatMQ.matches);if(!flatMQ.matches){cam=target(steps[cur]);apply(cam)}}
 addEventListener('resize',layout);flatMQ.addEventListener?.('change',layout);
-layout();go(0,0);
-if(!flatMQ.matches)setTimeout(()=>{if(cur===0)go(1,1800)},1400);
+layout();
+if(!flatMQ.matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){frames.forEach((f,k)=>{f.style.opacity=0;setTimeout(()=>f.style.opacity=1,500+k*160)})}
+go(0,0);
+if(!flatMQ.matches)setTimeout(()=>{if(cur===0)go(1,2400)},2600);
 }
 </script>
 </body>
