@@ -118,17 +118,22 @@ html.flat .kp .tg{font-size:30px}
 #dep .pad{padding:46px 76px 50px}
 #dep h2{font-size:48px}
 #dep .ey{margin-bottom:16px}
-.quotes{margin-top:26px;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:20px;flex:1}
+.quotes{margin-top:26px;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:20px;flex:1}
 .q{background:var(--panel);padding:22px 26px 18px;display:flex;flex-direction:column;gap:10px;position:relative}
-.q::before{content:"\201C";position:absolute;right:22px;top:14px;font:500 90px/1 Lora,serif;color:rgba(212,185,140,.35)}
-.q p{font:400 19px/1.45 Lora,Georgia,serif;color:var(--ink);padding-right:50px}
-.q span{margin-top:auto;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border-top:1px solid var(--line);padding-top:12px}
+.q::before{content:"\201C";position:absolute;right:14px;top:8px;font:500 64px/1 Lora,serif;color:rgba(212,185,140,.35)}
+.q p{font:400 17.5px/1.45 Lora,Georgia,serif;color:var(--ink);padding-right:18px}
+.q span{margin-top:auto;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border-top:1px solid var(--line);padding-top:12px}
 .q.lead1{grid-row:span 2;padding:28px 28px 22px;border-left:3px solid var(--gold)}
 .q.lead1::before{position:static;line-height:.7;color:var(--gold)}
 .q.lead1 p{font-size:21px;padding:0}
 .q.lead1::before{font-size:90px;height:36px}
 html.flat #dep .pad{padding:26px 20px}
 html.flat #dep h2{font-size:28px}
+.q.sum{background:transparent;border:1px solid rgba(212,185,140,.45);justify-content:center}
+.q.sum::before{content:none}
+.q.sum p.num{font:500 80px/1 Lora,Georgia,serif;color:var(--gold);margin-bottom:6px}
+.q.sum p:not(.num){font-family:Inter,sans-serif;font-size:16px;color:var(--muted);padding:0}
+.q.sum p.num span{font:inherit;letter-spacing:0;border:0;padding:0;color:inherit;text-transform:none;margin:0}
 html.flat .quotes{grid-template-columns:minmax(0,1fr);gap:14px}
 html.flat .q{padding:22px 20px}
 html.flat .q p{font-size:18px}
@@ -325,6 +330,8 @@ html.flat #bar{display:none}
       <div class="q"><p>Você sempre foi alguém muito especial, que fez a diferença aqui dentro. Você é muito bom.</p><span>Colega de equipe</span></div>
       <div class="q"><p>Sempre preocupado com o cliente e com o time. Me deu minha primeira oportunidade, me orientou e me promoveu. Além de chefe, sempre foi um amigo.</p><span>Analista que contratei e promovi</span></div>
       <div class="q"><p>Elogiei o seu trabalho e o do pessoal da sua equipe, que sempre me atende tão bem. Você é um bom amigo que eu fiz através do trabalho.</p><span>Cliente do setor público</span></div>
+      <div class="q"><p>Foi muito bom ter trabalhado contigo e compartilhado tantos momentos nessa caminhada. Você é um profissional incrível e tenho certeza de que ainda tem muita coisa boa pela frente.</p><span>Colega de longa data</span></div>
+      <div class="q sum"><p class="num"><span data-to="7">7</span></p><p>mensagens espontâneas de liderados, colegas, parceiros e clientes.</p></div>
     </div>
   </div>
 </section>
