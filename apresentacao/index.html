@@ -134,6 +134,11 @@ html.flat #dep h2{font-size:28px}
 .q.sum p.num{font:500 80px/1 Lora,Georgia,serif;color:var(--gold);margin-bottom:6px}
 .q.sum p:not(.num){font-family:Inter,sans-serif;font-size:16px;color:var(--muted);padding:0}
 .q.sum p.num span{font:inherit;letter-spacing:0;border:0;padding:0;color:inherit;text-transform:none;margin:0}
+.dhead{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.dstat{display:flex;align-items:center;gap:16px;max-width:360px;border-left:1px solid var(--line);padding-left:22px}
+.dstat .num{font-size:64px}
+.dstat p:not(.num){font-size:15px;color:var(--muted);line-height:1.4}
+html.flat .dhead{flex-direction:column;align-items:flex-start;gap:16px}
 html.flat .quotes{grid-template-columns:minmax(0,1fr);gap:14px}
 html.flat .q{padding:22px 20px}
 html.flat .q p{font-size:18px}
@@ -322,7 +327,7 @@ html.flat #bar{display:none}
 <section class="f" id="dep" data-x="-3000" data-y="-3050" data-s="1" data-r="-2" data-t="O que dizem">
   <div class="pad">
     <p class="ey">O que dizem colegas e clientes</p>
-    <h2>Liderança que as pessoas <em>lembram.</em></h2>
+    <div class="dhead"><h2>Liderança que as pessoas <em>lembram.</em></h2><div class="dstat"><p class="num"><span data-to="8">8</span></p><p>mensagens espontâneas de liderados, colegas, parceiros e clientes</p></div></div>
     <div class="quotes">
       <div class="q"><p>Você sempre foi um líder excelente. Me incentivou a crescer e a melhorar, e eu sempre vou ser grata por isso. Tenho certeza de que você vai continuar inspirando as pessoas que cruzam seu caminho.</p><span>Analista da equipe que liderei</span></div>
       <div class="q"><p>Um profissional super competente, com um coração gigante. Tudo aquilo com que você contribuiu ficará marcado. Obrigado por toda a disponibilidade e por toda a ajuda.</p><span>Parceira de negócios</span></div>
@@ -331,7 +336,7 @@ html.flat #bar{display:none}
       <div class="q"><p>Sempre preocupado com o cliente e com o time. Me deu minha primeira oportunidade, me orientou e me promoveu. Além de chefe, sempre foi um amigo.</p><span>Analista que contratei e promovi</span></div>
       <div class="q"><p>Elogiei o seu trabalho e o do pessoal da sua equipe, que sempre me atende tão bem. Você é um bom amigo que eu fiz através do trabalho.</p><span>Cliente do setor público</span></div>
       <div class="q"><p>Foi muito bom ter trabalhado contigo e compartilhado tantos momentos nessa caminhada. Você é um profissional incrível e tenho certeza de que ainda tem muita coisa boa pela frente.</p><span>Colega de longa data</span></div>
-      <div class="q sum"><p class="num"><span data-to="7">7</span></p><p>mensagens espontâneas de liderados, colegas, parceiros e clientes.</p></div>
+      <div class="q"><p>Agradeço pela oportunidade que você me confiou, pela empatia e, principalmente, pela humanidade com que lidou com meus desafios pessoais. Fez toda a diferença ter um chefe como você.</p><span>Ex-liderado</span></div>
     </div>
   </div>
 </section>
